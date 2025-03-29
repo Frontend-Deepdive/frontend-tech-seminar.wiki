@@ -18,6 +18,8 @@
 # Ref
 [우아한 기술블로그 Test코드 이론글](https://techblog.woowahan.com/17404/)
 
-[카카오 페이 실무 적용 글](https://tech.kakaopay.com/post/given-test-code-2/)
+[우테코 10분 테크톡](https://www.google.com/search?q=%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%ED%85%8C%EC%8A%A4%ED%8A%B8+%EC%BD%94%EB%93%9C&rlz=1C5CHFA_enKR1145KR1145&oq=%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%ED%85%8C%EC%8A%A4%ED%8A%B8+%EC%BD%94%EB%93%9C&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIKCAIQABiABBiiBDIHCAMQABjvBTIKCAQQABiABBiiBDIGCAUQRRg90gEIMjg4OGowajSoAgCwAgE&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:93352db5,vid:MN7Pw4mK6lU,st:0)
+
+[Toss 모닥불 테스트 코드](https://toss.tech/article/firesidechat_frontend_3)
 
 [FE 테스트 기본기 강의](https://www.inflearn.com/course/%EC%A3%BC%EB%8B%88%EC%96%B4-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%B3%B8%EA%B8%B0/dashboard)
