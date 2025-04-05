@@ -9,7 +9,7 @@
 
 ## Member
 
-|                 [@neungdong](https://www.github.com/neungdong)                  |                   [@abyss-s](https://www.github.com/abyss-s)                   |               [@silverain02](https://www.github.com/silverain02)                |
+|                 [예슬🐹](https://www.github.com/neungdong)                  |                   [영주👻](https://www.github.com/abyss-s)                   |               [은비🐰](https://www.github.com/silverain02)                |
 | :-----------------------------------------------------------------------------: | :----------------------------------------------------------------------------: | :-----------------------------------------------------------------------------: |
 | <img src="https://avatars.githubusercontent.com/u/171216963?v=4" width="100" /> | <img src="https://avatars.githubusercontent.com/u/77565980?v=4" width="100" /> | <img src="https://avatars.githubusercontent.com/u/108103346?v=4" width="100" /> |
 
