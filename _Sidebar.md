@@ -26,3 +26,15 @@
 
 </div>
 </details>
+
+<details>
+<summary>📖 3. Jest로 테스트코드 적용 </summary>
+<div markdown="1">
+
+- [🧾 과제 내용]([미션-3]-테스트-코드-방법론과-Jest)
+- [👩🏻‍💻 영주 회고]
+- [👩🏻‍💻 예슬 회고]
+- [👩🏻‍💻 은비 회고]
+
+</div>
+</details>
