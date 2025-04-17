@@ -1,6 +1,6 @@
 # [미션 3] jest로 테스트 코드 작성하기
 
-> [PR 링크 바로가기]()
+> [PR 링크 바로가기](https://github.com/Frontend-Deepdive/react-test-jest/pull/2)
 
 ## 구현 방식
 
